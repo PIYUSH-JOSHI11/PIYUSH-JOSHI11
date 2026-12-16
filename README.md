@@ -44,22 +44,33 @@ Outside of support, I'm learning to build with the **MERN stack**, workflow auto
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb&theme=dark" alt="HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB icons" />
 </p>
 
-**AI, automation & daily tools**
+**Java full stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgresql&theme=dark" alt="Java, Spring, Maven, MySQL, and PostgreSQL icons" />
+</p>
+
+**AI, agents & developer tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode,postman&theme=dark" alt="Python, Git, GitHub, VS Code, and Postman icons" />
   <br />
-  <img src="https://img.shields.io/badge/AGENTIC%20AI-EXPLORING-FF6A00?style=for-the-badge&labelColor=111111" alt="Exploring agentic AI" />
-  <img src="https://img.shields.io/badge/LLMs%20%26%20AI%20WORKFLOWS-LEARNING-FF8C42?style=for-the-badge&labelColor=111111" alt="Learning about LLMs and AI workflows" />
-  <img src="https://img.shields.io/badge/AUTOMATION-BUILDING-CC5500?style=for-the-badge&labelColor=111111" alt="Building automation" />
+  <img src="https://img.shields.io/badge/AGENTIC%20AI-EXPLORING-FF6A00?style=for-the-badge&labelColor=0D1117&logo=probot&logoColor=white" alt="Exploring agentic AI" />
+  <img src="https://img.shields.io/badge/GEMINI-EXPLORING-FF8C42?style=for-the-badge&labelColor=0D1117&logo=googlegemini&logoColor=white" alt="Exploring Google Gemini" />
+  <img src="https://img.shields.io/badge/CLAUDE-EXPLORING-CC5500?style=for-the-badge&labelColor=0D1117&logo=anthropic&logoColor=white" alt="Exploring Claude by Anthropic" />
+  <img src="https://img.shields.io/badge/NVIDIA%20AI-EXPLORING-76B900?style=for-the-badge&labelColor=0D1117&logo=nvidia&logoColor=white" alt="Exploring NVIDIA AI" />
+  <img src="https://img.shields.io/badge/LLMs%20%26%20AI%20WORKFLOWS-LEARNING-FF8C42?style=for-the-badge&labelColor=0D1117" alt="Learning about LLMs and AI workflows" />
+  <img src="https://img.shields.io/badge/AUTOMATION-BUILDING-CC5500?style=for-the-badge&labelColor=0D1117&logo=githubactions&logoColor=white" alt="Building automation" />
 </p>
 
-*These are learning interests, not a claim that I use every technology professionally.*
+*These are technologies and tools I'm exploring—not a claim that I use them all professionally.*
 
 ## `04` / Current objectives
 
 - 🔥 Strengthen my JavaScript foundations and build practical MERN projects.
+- ☕ Learn Java and Spring for full-stack application development.
 - 🤖 Understand how to design useful, responsible AI agents and workflows.
+- 🧪 Experiment with Gemini, Claude, and NVIDIA's AI ecosystem.
 - 🛠️ Improve my Git, documentation, and automation skills by building.
 - 🧩 Keep bringing a calm, customer-first approach to technical problem solving.
 
@@ -76,7 +87,11 @@ Outside of support, I'm learning to build with the **MERN stack**, workflow auto
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PIYUSH-JOSHI11&bg_color=0D1117&color=E6EDF3&line=FF6A00&point=FFB366&area=true&hide_border=true" alt="GitHub contribution activity graph in a black and orange theme" width="96%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PIYUSH-JOSHI11&theme=github_dark" alt="GitHub contribution and activity summary in dark theme" width="96%" />
+
+<br />
+
+<img src="https://ghchart.rshah.org/FF6A00/PIYUSH-JOSHI11" alt="GitHub contribution calendar heatmap in orange" width="96%" />
 
 </div>
 
@@ -86,7 +101,9 @@ If you're into customer-first problem solving, web development, or practical AI 
 
 <div align="center">
 
-### `KEEP BUILDING. KEEP LEARNING. STAY HUMAN.` 🔥
+### `ENGINEERS TURN "WHAT IF?" INTO WHAT'S NEXT.` 🔥
+
+<sub>We build tools, systems, and ideas that help people do more. Stay curious, make it useful, and keep the human in the loop.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,55:301000,100:050505&height=130&section=footer" width="100%" alt="Black and orange animated footer" />
 
